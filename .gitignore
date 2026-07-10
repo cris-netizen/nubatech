@@ -1,0 +1,9 @@
+# Secretos — NUNCA commitear
+.artefacto.env
+.env
+*.key
+
+# Generados / dependencias
+node_modules/
+output.json
+.DS_Store
