@@ -1,59 +1,62 @@
 // ============================================================
-// Theme — branding Puente OS (fondo blanco, acento índigo #363090).
-// Colores directos (prototipo). CSS inline via React.CSSProperties.
+// Theme — Light tech-minimal (Vercel/Linear light). Ver DESIGN.md.
+// Frío casi-blanco, hairlines, radios chicos, mono para datos,
+// sin sombras, CTA negro rectangular. Jerarquía por estructura.
 // ============================================================
 
 export const theme = {
   colors: {
     bg:        '#ffffff',
-    bgApp:     '#f6f6fa',
+    bgApp:     '#fbfbfc',   // canvas gris frío casi blanco
     surface:   '#ffffff',
-    surfaceAlt:'#f6f6fa',
-    surfaceHover: '#f0eef8',
+    surfaceAlt:'#f7f7f8',   // panel interior / subtle
+    surfaceHover: '#f4f4f5',
 
-    border:      '#e7e7ef',
-    borderStrong:'#d6d6e2',
+    border:      '#eaeaea',  // hairline 1px
+    borderStrong:'#dcdcde',
 
-    text:      '#191933',
-    textDim:   '#54546e',
-    textMuted: '#8a8aa2',
-    textFaint: '#b4b4c6',
+    text:      '#0a0a0a',    // negro real
+    textDim:   '#52525b',
+    textMuted: '#71717a',
+    textFaint: '#a1a1aa',
 
-    accent:      '#363090', // índigo Puente
-    accentLight: '#9f8ec3',
-    accentBg:    '#f0eef8',
-    accentGlow:  'rgba(54,48,144,0.12)',
+    accent:      '#2563eb',  // azul preciso, solo funcional
+    accentStrong:'#1d4ed8',
+    accentLight: '#93b4f5',
+    accentBg:    '#eff4ff',
+    accentGlow:  'rgba(37,99,235,0.10)',
 
-    success: '#1f9d55',
-    successBg:'#e6f6ec',
-    warning: '#c77700',
-    warningBg:'#fdf3e3',
-    danger:  '#d64545',
-    dangerBg:'#fbeceb',
-    info:    '#2563eb',
-    infoBg:  '#e8f0fe',
-    neutral: '#8a8aa2',
+    cta:       '#0a0a0a',    // acción principal: negro rectangular
+    ctaHover:  '#262626',
+    ctaText:   '#ffffff',
+
+    success: '#16a34a', successBg: '#edf7ef',
+    warning: '#d97706', warningBg: '#fbf3e6',
+    danger:  '#dc2626', dangerBg:  '#fcecec',
+    info:    '#2563eb', infoBg:    '#eff4ff',
+    neutral: '#a1a1aa',
 
     white: '#ffffff',
     black: '#000000',
   },
-  font:     "ui-sans-serif, system-ui, -apple-system, 'Inter', sans-serif",
-  fontMono: "ui-monospace, 'JetBrains Mono', 'SF Mono', monospace",
+  font:     "'APK Protocol', 'Söhne', ui-sans-serif, system-ui, -apple-system, 'Inter', sans-serif",
+  fontMono: "'JetBrains Mono', ui-monospace, 'SF Mono', 'Menlo', monospace",
 
-  radius:     '10px',
-  radiusSm:   '7px',
-  radiusXs:   '5px',
-  radiusLg:   '14px',
+  // radios chicos — nada de pills salvo puntos/rings circulares
+  radius:     '6px',
+  radiusSm:   '5px',
+  radiusXs:   '4px',
+  radiusLg:   '8px',
   radiusFull: '999px',
 
-  shadow:   '0 1px 2px rgba(25,25,51,0.04), 0 1px 3px rgba(25,25,51,0.06)',
-  shadowMd: '0 4px 12px rgba(25,25,51,0.08)',
-  shadowLg: '0 12px 32px rgba(25,25,51,0.12)',
+  // sombras casi nulas — la estructura la dan los bordes
+  shadow:   '0 1px 1px rgba(10,10,15,0.02)',
+  shadowMd: '0 2px 6px rgba(10,10,15,0.04)',
+  shadowLg: '0 8px 28px rgba(10,10,15,0.08)',
 
   space: { xs: '4px', sm: '8px', md: '12px', lg: '16px', xl: '24px', xxl: '32px', xxxl: '48px' },
 };
 
-// Color por estado del deal (máquina de estados del design doc)
 export const dealEstadoColor = (e: string) => {
   switch (e) {
     case 'lead_registrado':      return theme.colors.neutral;
